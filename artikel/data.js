@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "Tips Packing Paket Saat Musim Hujan agar Tidak Basah| Lion Parcel Bandung",
+    deskripsi: "musim hujan tiba,yuk cek packingan paketnya sebelum di kirim",
+    tanggal: "28 november 2026",
+    gambar: "images/packing-musim-hujan-lion-parcel.jpeg",
+    link: "tips-packing-paket-musim-hujan-agar-tidak-basah.html"
+},
+    {
     judul: "Modus Penipuan COD Ongkir! Penerima Wajib Tau, Jangan Sampai Kena Tipu | Lion Parcel Bandung",
     deskripsi: "Modus penipuan COD ongkir terbaru! Penerima wajib tau",
     tanggal: "27 november 2026",
