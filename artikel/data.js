@@ -1,5 +1,26 @@
 const artikelData = [
 {
+    judul: "Jasa Kirim Paket ke Malaysia Murah, Cepat & Aman 2026| Lion Parcel Bandung",
+    deskripsi: "Jasa kirim paket ke Malaysia murah & cepat dari Bandung",
+    tanggal: "29 november 2026",
+    gambar: "images/jasa-kirim-paket-ke-malaysia.jpeg",
+    link: "jasa-kirim-paket-ke-malaysia.html"
+},
+    {
+    judul: "Jasa Kirim Paket ke Singapura Murah & Cepat| Lion Parcel Bandung",
+    deskripsi: "Jasa kirim paket ke Singapura murah, cepat 3-5 hari",
+    tanggal: "29 november 2026",
+    gambar: "images/jasa-kirim-paket-ke-singapura.jpeg",
+    link: "jasa-kirim-paket-ke-singapura.html"
+},
+    {
+    judul: "Jasa Kirim Paket ke Taiwan Murah, Cepat & Aman | Lion Parcel Bandung",
+    deskripsi: "Jasa kirim paket ke Taiwan murah",
+    tanggal: "29 november 2026",
+    gambar: "images/jasa-kirim-paket-ke-taiwan.jpeg",
+    link: "jasa-kirim-paket-ke-taiwan.html"
+},
+    {
     judul: "Tips Packing Paket Saat Musim Hujan agar Tidak Basah| Lion Parcel Bandung",
     deskripsi: "musim hujan tiba,yuk cek packingan paketnya sebelum di kirim",
     tanggal: "28 november 2026",
