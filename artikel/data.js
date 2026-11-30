@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "Ongkir Murah Bandung-Jakarta Mulai 4rb| Lion Parcel Bandung",
+    deskripsi: "Cari ongkir murah Bandung-Jakarta?lionparcel in ajaaa",
+    tanggal: "30 november 2026",
+    gambar: "images/ongkir-murah-bandung-jakarta-mulai-4rb.jpeg",
+    link: "ongkir-murah-bandung-jakarta-mulai-4rb.html"
+},
+    {
     judul: "Jasa Kirim Paket ke Malaysia Murah, Cepat & Aman 2026| Lion Parcel Bandung",
     deskripsi: "Jasa kirim paket ke Malaysia murah & cepat dari Bandung",
     tanggal: "29 november 2026",
