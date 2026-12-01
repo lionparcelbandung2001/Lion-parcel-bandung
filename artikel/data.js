@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "Lion Parcel Terdekat di Nagreg, Bandung - Paling Dekat & Buka Tiap Hari | Lion Parcel Bandung",
+    deskripsi: "Cari Lion Parcel terdekat di Nagreg, Bandung? wa kami ya",
+    tanggal: "01 desember 2026",
+    gambar: "images/lion-parcel-terdekat-di-nagreg.jpeg",
+    link: "lion-parcel-terdekat-di-nagreg-bandung.html"
+},
+    {
     judul: "Ongkir Murah Bandung-Jakarta Mulai 4rb| Lion Parcel Bandung",
     deskripsi: "Cari ongkir murah Bandung-Jakarta?lionparcel in ajaaa",
     tanggal: "30 november 2026",
