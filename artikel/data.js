@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "Lion Parcel Terdekat di Cikancung Bandung| Lion Parcel Bandung",
+    deskripsi: "Cari Lion Parcel terdekat di Cikancung Bandung?  wa kami ya",
+    tanggal: "02 desember 2026",
+    gambar: "images/lion-parcel-terdekat-di-cikancung-bandung.jpeg",
+    link: "lion-parcel-terdekat-di-cikancung-bandung.html"
+},
+    {
     judul: "Lion Parcel Terdekat di Nagreg, Bandung - Paling Dekat & Buka Tiap Hari | Lion Parcel Bandung",
     deskripsi: "Cari Lion Parcel terdekat di Nagreg, Bandung? wa kami ya",
     tanggal: "01 desember 2026",
