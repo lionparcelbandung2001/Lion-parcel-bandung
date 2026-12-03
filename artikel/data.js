@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "Pengiriman Paket Bandung ke Timor Leste| Lion Parcel Bandung",
+    deskripsi: "Cari pengiriman paket Bandung ke Timor Leste?  wa kami ya",
+    tanggal: "03 desember 2026",
+    gambar: "images/pengiriman-paket-bandung-timor-leste.jpeg",
+    link: "pengiriman-paket-bandung-ke-timor-leste.html"
+},
+    {
     judul: "Lion Parcel Terdekat di Cikancung Bandung| Lion Parcel Bandung",
     deskripsi: "Cari Lion Parcel terdekat di Cikancung Bandung?  wa kami ya",
     tanggal: "02 desember 2026",
