@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "Nomor Telepon Toko Wajib Dicantumkan untuk Interpack China & Hong Kong| Lion Parcel Bandung",
+    deskripsi: "Kirim Interpack Lion Parcel ke China dan Hong Kong? Cantumkan nomor telepon toko, alamat lengkap, serta nomor penerima yang aktif agar pengantaran lancar.",
+    tanggal: "04 desember 2026",
+    gambar: "images/nomor-telepon-toko-interpack-china-hong-kong.jpeg",
+    link: "nomor-telepon-toko-pengiriman-interpack-china-hong-kong.html"
+},
+    {
     judul: "Pengiriman Paket Bandung ke Timor Leste| Lion Parcel Bandung",
     deskripsi: "Cari pengiriman paket Bandung ke Timor Leste?  wa kami ya",
     tanggal: "03 desember 2026",
