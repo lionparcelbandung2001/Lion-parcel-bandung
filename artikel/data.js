@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "Kirim Paket ke Mesir dari Indonesia: Ongkir dan Lion Parcel Interpack| Lion Parcel Bandung",
+    deskripsi: "Ingin kirim paket ke Mesir? Kenali layanan Lion Parcel Interpack, cara cek ongkir, dokumen, bea cukai, dan konsultasi pengiriman dari Bandung",
+    tanggal: "05 desember 2026",
+    gambar: "images/kirim-paket-ke-mesir.jpeg",
+    link: "kirim-paket-ke-mesir-lion-parcel-interpack.html"
+},
+    {
     judul: "Nomor Telepon Toko Wajib Dicantumkan untuk Interpack China & Hong Kong| Lion Parcel Bandung",
     deskripsi: "Kirim Interpack Lion Parcel ke China dan Hong Kong? Cantumkan nomor telepon toko, alamat lengkap, serta nomor penerima yang aktif agar pengantaran lancar.",
     tanggal: "04 desember 2026",
