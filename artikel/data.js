@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "Pengiriman Express 1-2 Hari Bandung ke Bali (Denpasar)| Lion Parcel Bandung",
+    deskripsi: "Cari pengiriman express Bandung ke Bali? Lion Parcel dong",
+    tanggal: "06 desember 2026",
+    gambar: "images/pengiriman-express-bandung-bali.jpeg",
+    link: "pengiriman-express-1-2-hari-bandung-ke-bali-denpasar.html"
+},
+    {
     judul: "Kirim Paket ke Mesir dari Indonesia: Ongkir dan Lion Parcel Interpack| Lion Parcel Bandung",
     deskripsi: "Ingin kirim paket ke Mesir? Kenali layanan Lion Parcel Interpack, cara cek ongkir, dokumen, bea cukai, dan konsultasi pengiriman dari Bandung",
     tanggal: "05 desember 2026",
