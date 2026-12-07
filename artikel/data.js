@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "Pengiriman Paket Bandung ke Hongkong, Ongkir Murah & Cepat via Lion Parcel| Lion Parcel Bandung",
+    deskripsi: "Kirim paket Bandung ke Hongkong via Lion Parcel Interpack. Ongkir murah, aman, tracking real-time",
+    tanggal: "07 desember 2026",
+    gambar: "images/pengiriman-paket-bandung-ke-hongkong.jpeg",
+    link: "pengiriman-paket-bandung-ke-hongkong.html"
+},
+    {
     judul: "Pengiriman Express 1-2 Hari Bandung ke Bali (Denpasar)| Lion Parcel Bandung",
     deskripsi: "Cari pengiriman express Bandung ke Bali? Lion Parcel dong",
     tanggal: "06 desember 2026",
