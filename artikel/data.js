@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "Pengiriman Paket Bandung ke Macau, Cek Ongkir & Cara Kirim| Lion Parcel Bandung",
+    deskripsi: "Cari jasa pengiriman paket Bandung ke Macau?LION PARCELIN AJA,BERANI DI ANDELIN",
+    tanggal: "09 desember 2026",
+    gambar: "images/pengiriman-paket-bandung-ke-macau.jpeg",
+    link: "pengiriman-paket-bandung-ke-macau.html"
+},
+    {
     judul: "Kirim Paket Bandung ke Qatar Murah & Cepat via Lion Parcel| Lion Parcel Bandung",
     deskripsi: "Cara kirim paket Bandung ke Qatar murah, cepat & aman via Lion Parcel",
     tanggal: "08 desember 2026",
