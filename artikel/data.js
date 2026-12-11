@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "lionparcel terdekat di tanjunglaya| Lion Parcel Bandung",
+    deskripsi: "Cari lionparcel di tanjunglaya?hubungi kami ya,gratis jemput paket",
+    tanggal: "11 desember 2026",
+    gambar: "images/.jpeg",
+    link: "lionparcel-terdekat-di-tanjunglaya.html"
+},
+    {
     judul: "Pengiriman Paket Bandung ke Macau, Cek Ongkir & Cara Kirim| Lion Parcel Bandung",
     deskripsi: "Cari jasa pengiriman paket Bandung ke Macau?LION PARCELIN AJA,BERANI DI ANDELIN",
     tanggal: "09 desember 2026",
