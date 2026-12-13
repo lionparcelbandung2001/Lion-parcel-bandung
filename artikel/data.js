@@ -10,7 +10,7 @@ const artikelData = [
     judul: "lionparcel terdekat di tanjunglaya| Lion Parcel Bandung",
     deskripsi: "Cari lionparcel di tanjunglaya?hubungi kami ya,gratis jemput paket",
     tanggal: "11 desember 2026",
-    gambar: "images/.jpeg",
+    gambar: "images/lion-parcel-terdekat-tanjunglaya.jpeg",
     link: "lionparcel-terdekat-di-tanjunglaya.html"
 },
     {
