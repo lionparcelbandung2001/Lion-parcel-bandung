@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "mengenal lebih dekat jastip lionparcel-liojastip| Lion Parcel Bandung",
+    deskripsi: "apa itu liojastip-jastip lionparcel?yuk cek",
+    tanggal: "13 desember 2026",
+    gambar: "images/jastip-lionparcel.jpeg",
+    link: "mengenal-lebih-dekat-jastip-lionparcel.html"
+},
+    {
     judul: "lionparcel terdekat di tanjunglaya| Lion Parcel Bandung",
     deskripsi: "Cari lionparcel di tanjunglaya?hubungi kami ya,gratis jemput paket",
     tanggal: "11 desember 2026",
