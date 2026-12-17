@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "larangan kiriman buah ke luar negeri via lionparcel| Lion Parcel Bandung",
+    deskripsi: "kirim mangga ke luar negeri?yuk cek apa saja yg di larang di pengiriman luar negeri",
+    tanggal: "17 desember 2026",
+    gambar: "images/larangan-kirim-buah-interpack.jpg",
+    link: "pengiriman-paket-ke-luar-negeri-aturan-barang-terlarang.html"
+},
+    {
     judul: "mengenal lebih dekat jastip lionparcel-liojastip| Lion Parcel Bandung",
     deskripsi: "apa itu liojastip-jastip lionparcel?yuk cek",
     tanggal: "13 desember 2026",
