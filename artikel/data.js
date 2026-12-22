@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "kirim sparepart kendaraan ke china dan hongkong via lionparcel| Lion Parcel Bandung",
+    deskripsi: "mau kirim sparepart kendaraan ke china dan hongkong?yuk cek apa saja yg di perlukan pengiriman luar negeri",
+    tanggal: "22 desember 2026",
+    gambar: "images/sparepart-china-hong-kong-lion-parcel.jpeg",
+    link: "syarat-kirim-sparepart-china-hong-kong-lion-parcel.html"
+},
+    {
     judul: "larangan kiriman buah ke luar negeri via lionparcel| Lion Parcel Bandung",
     deskripsi: "kirim mangga ke luar negeri?yuk cek apa saja yg di larang di pengiriman luar negeri",
     tanggal: "17 desember 2026",
