@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "yuk kenalan liojastip lionparcel| Lion Parcel Bandung",
+    deskripsi: "apa itu liojastip?yuk cek disini",
+    tanggal: "23 desember 2026",
+    gambar: "images/liojastip-jastip-lionparcel.jpeg",
+    link: "liojastip-jastip-lionparcel.html"
+},
+    {
     judul: "kirim sparepart kendaraan ke china dan hongkong via lionparcel| Lion Parcel Bandung",
     deskripsi: "mau kirim sparepart kendaraan ke china dan hongkong?yuk cek apa saja yg di perlukan pengiriman luar negeri",
     tanggal: "22 desember 2026",
