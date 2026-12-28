@@ -1,5 +1,12 @@
 const artikelData = [
 {
+    judul: "kirim paket DG  ke SINGAPURA dan MALAYSIA via lionparcel| Lion Parcel Bandung",
+    deskripsi: "mau kirim BARANG DG ke SINGAPURA dan MALAYSIA?yuk cek apa saja yg di perlukan pengiriman luar negeri",
+    tanggal: "28 desember 2026",
+    gambar: "images/ketentuan-pengiriman-dg-singapura-malaysia.jpeg",
+    link: "ketentuan-pengiriman-dg-singapura-malaysia.html"
+},
+    {
     judul: "yuk kenalan liojastip lionparcel| Lion Parcel Bandung",
     deskripsi: "apa itu liojastip?yuk cek disini",
     tanggal: "23 desember 2026",
